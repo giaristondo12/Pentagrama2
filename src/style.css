@@ -1,0 +1,49 @@
+:root {
+    --unitat: 6.66px;
+    --altura: 140px;
+}
+.sol2 { margin-top: calc(var(--unitat) * -5); }
+.fa2 { margin-top: calc(var(--unitat) * -4); }
+.mi2 { margin-top: calc(var(--unitat) * -3); }
+.re2 { margin-top: calc(var(--unitat) * -2); }
+.do2 { margin-top: calc(var(--unitat) * -1); }
+.si1 { margin-top: calc(var(--unitat) * 0); }
+.la1 { margin-top: calc(var(--unitat) * 1); }
+.sol1 { margin-top: calc(var(--unitat) * 2); }
+.fa1 { margin-top: calc(var(--unitat) * 3); }
+.mi1 { margin-top: calc(var(--unitat) * 4); }
+.re1 { margin-top: calc(var(--unitat) * 5); }
+
+.fons {
+    position: absolute;
+}
+body {
+    background-color: white;
+}
+.barra > img {
+    width: 20px;
+    height: 240px;
+}
+.nota > img {
+    width: 40px;
+    height: 240px;
+}
+.compas {
+    float: left;
+}
+.barra {
+    float: left;
+    width: 20px;
+    height: var(--altura);
+}
+.nota {
+    float: left;
+    width: 40px;
+    height: var(--altura);
+}
+h1 {
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 0;
+    font-size: 35pt;
+}

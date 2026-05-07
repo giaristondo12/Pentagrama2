@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="200" height="1200"
+     viewBox="-1.5 -6 3 12">
+
+    <defs>
+        <mask id="mask">
+            <ellipse rx="0.7" ry="0.5" fill="white"/>
+            <ellipse rx="0.3" ry="0.45" transform="rotate(-25)"/>
+        </mask>
+    </defs>
+
+    <g id="a" transform="translate(0 0)" mask="url(#mask)">
+        <ellipse rx="0.7" ry="0.5"/>
+    </g>
+</svg>

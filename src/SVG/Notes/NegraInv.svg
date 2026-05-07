@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="200" height="1200"
+     viewBox="-1.5 -6 3 12">
+
+    <g transform="rotate(180)">
+        <ellipse rx="0.6" ry="0.4" transform="rotate(-30)"/>
+        <path d="M 0.505 -0.2 v -3" stroke="black" stroke-width="0.1"/>
+    </g>
+</svg>
